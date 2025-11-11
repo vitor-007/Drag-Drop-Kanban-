@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quadro Kanban - Drag & Drop</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <main class="board">
+    <header class="board__header">
+      <div>
+        <h1>Quadro Kanban</h1>
+        <p>Arraste e solte as tarefas entre as colunas para organizar seu fluxo de trabalho.</p>
+      </div>
+    </header>
+
+    <section class="columns" aria-label="Quadro Kanban">
+
+      <article class="column">
+        <div class="column__header">
+          <h2>To Do</h2>
+          <span class="column__tag column__tag--todo">Planejar</span>
+        </div>
+
+        <div id="tasks--todo" class="tasks-list" aria-label="Tarefas a fazer">
+          <article class="task">
+            <header>
+              <h3>Atualizar layout da landing page</h3>
+            </header>
+
+            <div class="tags">
+              <div class="tag tag--frontend">Front-End</div>
+              <div class="tag tag--design">UI / UX</div>
+            </div>
+
+            <footer>
+              <div class="profile">
+                <img 
+                  src="foto_perfil.jpeg" 
+                  alt="Foto de perfil"
+                />
+              </div>
+              <span>Hoje • 28 Nov</span>
+            </footer>
+          </article>
+
+          <article class="task">
+            <header>
+              <h3>Criar componente de card reutilizável</h3>
+            </header>
+
+            <div class="tags">
+              <div class="tag tag--frontend">Front-End</div>
+            </div>
+
+            <footer>
+              <div class="profile">
+                <img 
+                  src="foto_perfil.jpeg" 
+                  alt="Foto de perfil"
+                />
+              </div>
+              <span>Essa semana</span>
+            </footer>
+          </article>
+        </div>
+      </article>
+
+      <article class="column">
+        <div class="column__header">
+          <h2>Doing</h2>
+          <span class="column__tag column__tag--doing">Em andamento</span>
+        </div>
+
+        <div id="tasks--doing" class="tasks-list" aria-label="Tarefas em andamento">
+          <article class="task">
+            <header>
+              <h3>Integração com API de tarefas</h3>
+            </header>
+
+            <div class="tags">
+              <div class="tag tag--backend">Back-End</div>
+              <div class="tag tag--devops">DevOps</div>
+            </div>
+
+            <footer>
+              <div class="profile">
+                <img 
+                  src="foto_perfil.jpeg" 
+                  alt="Foto de perfil"
+                />
+              </div>
+              <span>Em progresso</span>
+            </footer>
+          </article>
+        </div>
+      </article>
+
+      <article class="column">
+        <div class="column__header">
+          <h2>Done</h2>
+          <span class="column__tag column__tag--done">Concluído</span>
+        </div>
+
+        <div id="tasks--done" class="tasks-list" aria-label="Tarefas concluídas">
+          <article class="task">
+            <header>
+              <h3>Configurar drag & drop com SortableJS</h3>
+            </header>
+
+            <div class="tags">
+              <div class="tag tag--frontend">Front-End</div>
+            </div>
+
+            <footer>
+              <div class="profile">
+                <img 
+                  src="foto_perfil.jpeg" 
+                  alt="Foto de perfil"
+                />
+              </div>
+              <span>Ontem</span>
+            </footer>
+          </article>
+        </div>
+      </article>
+    </section>
+  </main>
+  
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
